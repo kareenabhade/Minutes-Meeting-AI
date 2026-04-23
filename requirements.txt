@@ -1,0 +1,6 @@
+transformers
+librosa
+soundfile
+gradio
+fpdf
+torch
